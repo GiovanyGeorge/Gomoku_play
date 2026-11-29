@@ -1,0 +1,51 @@
+"""Game logic package for Gomoku (board state and rules)."""
+
+from game.board import (
+    BLACK,
+    DEFAULT_BOARD_SIZE,
+    EMPTY,
+    SUPPORTED_BOARD_SIZES,
+    WHITE,
+    Board,
+    create_board,
+)
+from game.rules import (
+    DIRECTIONS,
+    EXACT_FIVE_ONLY,
+    WIN_LENGTH,
+    check_anti_diagonal_win,
+    check_draw,
+    check_horizontal_win,
+    check_main_diagonal_win,
+    check_vertical_win,
+    check_winner,
+    check_winner_at,
+    get_opponent,
+    is_terminal_state,
+    is_winning_length,
+    switch_turn,
+)
+
+__all__ = [
+    "EMPTY",
+    "BLACK",
+    "WHITE",
+    "DEFAULT_BOARD_SIZE",
+    "SUPPORTED_BOARD_SIZES",
+    "Board",
+    "create_board",
+    "WIN_LENGTH",
+    "EXACT_FIVE_ONLY",
+    "DIRECTIONS",
+    "get_opponent",
+    "switch_turn",
+    "is_winning_length",
+    "check_horizontal_win",
+    "check_vertical_win",
+    "check_main_diagonal_win",
+    "check_anti_diagonal_win",
+    "check_winner_at",
+    "check_winner",
+    "check_draw",
+    "is_terminal_state",
+]
